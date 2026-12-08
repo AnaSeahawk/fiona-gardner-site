@@ -359,3 +359,4 @@ a:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
 .testimonial-image--tall { width: min(100%, 15rem); }
 .testimonial-image--wide { width: min(100%, 30rem); }
 .testimonial-image--tall img { aspect-ratio: 9 / 16; }
+.testimonial-image--wide img { aspect-ratio: auto; }
